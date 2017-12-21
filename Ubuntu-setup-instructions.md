@@ -4,7 +4,8 @@ curl -O http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_6
 sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/7fa2af80.pub
 sudo dpkg -i cuda-repo-ubuntu1704_9.1.85-1_amd64.deb
 sudo apt-get update
-sudo apt-get install cuda
+sudo apt-get install aptitude
+sudo aptitude install cuda
 ```
 
 Step 2: Install Anaconda3
