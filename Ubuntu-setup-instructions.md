@@ -16,9 +16,9 @@ sh ./Anaconda3-5.0.1-Linux-x86_64.sh
 Step 3: Add the following lines to the file `~/.bashrc`:
 ```
 export CUDA_HOME=/usr/local/cuda
-export DYLD_LIBRARY_PATH=”$DYLD_LIBRARY_PATH:$CUDA_HOME/lib”
-export PATH=”$CUDA_HOME/bin:$PATH”
-export LD_LIBRARY_PATH=”$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64"
+export DYLD_LIBRARY_PATH="$DYLD_LIBRARY_PATH:$CUDA_HOME/lib"
+export PATH="$CUDA_HOME/bin:$PATH"
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64"
 ```
 
 Step 4: **Open a new terminal window**. Install python packages using `conda` and `pip`:
