@@ -1,3 +1,5 @@
+Instructions to setup CUDA/pyCUDA environment and run the benchmark case on Ubuntu 17.04.
+
 Step 1: Install CUDA
 ```
 curl -O http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1704/x86_64/cuda-repo-ubuntu1704_9.1.85-1_amd64.deb
